@@ -1,0 +1,43 @@
+{
+  "name": "vless-vpn-generator",
+  "version": "1.0.0",
+  "description": "VLESS VPN Generator - Website and Telegram Bot for generating VLESS keys",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "vless",
+    "vpn",
+    "telegram",
+    "bot",
+    "instagram",
+    "youtube",
+    "discord"
+  ],
+  "author": "VLESS VPN Team",
+  "license": "MIT",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/vless-vpn-generator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/vless-vpn-generator/issues"
+  },
+  "homepage": "https://github.com/yourusername/vless-vpn-generator#readme"
+}
