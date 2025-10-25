@@ -126,6 +126,12 @@ npm start
 
 📖 **Подробные инструкции:** [BOT_SETUP.md](BOT_SETUP.md)
 
+## 📦 GitHub
+
+Проект готов для загрузки на GitHub! 
+
+📋 **Инструкции по созданию репозитория:** [GITHUB_SETUP.md](GITHUB_SETUP.md)
+
 ## 🔌 API Интеграция
 
 Сайт интегрирован с API `https://keysray.com/vless/` для получения реальных VLESS ключей.
